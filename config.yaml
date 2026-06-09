@@ -1,0 +1,29 @@
+# Fundraising Intelligence Platform Configuration
+project:
+  name: "Fundraising Intelligence Platform for Animal Advocacy"
+  version: "0.1.0"
+  description: "AI-powered insights to help animal advocacy organizations maximize donations and impact."
+
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  sample_datasets:
+    - "donor_history.csv"
+    - "campaign_performance.csv"
+
+models:
+  save_dir: "models/"
+  default_model: "catboost_donor_prediction.joblib"
+
+dashboard:
+  title: "Animal Advocacy Fundraising Intelligence"
+  port: 8501
+
+ml:
+  random_state: 42
+  test_size: 0.2
+  target_column: "donated"
+
+paths:
+  src: "src/"
+  dashboard: "dashboard/"
